@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Canta con Micho</title>
+
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1fb5d9">
+
+<!-- iPhone / iPad -->
+<link rel="apple-touch-icon" href="iconos/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Gatito">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="escenario" id="escenario">
+  <div class="capa visible" id="capaA"></div>
+  <div class="capa" id="capaB"></div>
+
+  <div class="radio" id="radio" aria-hidden="true">
+    <img src="imagenes/radio.png" alt="">
+  </div>
+
+<button class="inicio" id="inicio" aria-label="Volver al inicio">
+  <img src="imagenes/boton-casita.png" alt="">
+</button>
+
+  <nav class="botonera" id="botonera" aria-label="Canciones"></nav>
+  <div class="aviso" id="aviso" role="status"></div>
+  <audio id="audio" preload="auto"></audio>
+</main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
